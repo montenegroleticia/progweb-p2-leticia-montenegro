@@ -1,7 +1,7 @@
 import ItemPaciente from './ItemPaciente.jsx';
 
-export default function ListaPacientes({ pacientes, onRemover }) {
-  // estado vazio: se não tem ninguém, mostro o que fazer em vez da tabela
+export default function ListaPacientes({ pacientes, onEditar, onRemover }) {
+  // estado vazio: digo o que fazer em vez de mostrar uma tabela sem nada
   if (pacientes.length === 0) {
     return (
       <p className="text-muted text-center py-4 mb-0">
@@ -24,7 +24,7 @@ export default function ListaPacientes({ pacientes, onRemover }) {
         </thead>
         <tbody>
           {pacientes.map((paciente) => (
-            <ItemPaciente key={paciente.id} paciente={paciente} onRemover={onRemover} />
+            <ItemPaciente key={paciente.id} paciente={paciente} onEditar={onEditar} onRemover={onRemover} />
           ))}
         </tbody>
       </table>
