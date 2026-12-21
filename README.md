@@ -5,7 +5,7 @@ Programação Web, UEPB, 2026.2. Autora: Letícia Montenegro.
 
 ## Links
 
-- Aplicação publicada: (link da Vercel)
+- Aplicação publicada: https://p2-leticia-clinica.vercel.app
 - API (Render): https://p1-leticia-clinica-api.onrender.com
 - Repositório do Projeto 1: https://github.com/montenegroleticia/progweb-p1-leticia-montenegro
 - Protótipo no Figma: https://www.figma.com/proto/E6BiSNhh4f4JNzSbySfVis/Projeto-2---Let%C3%ADcia-Montenegro?node-id=4-2&starting-point-node-id=4%3A2
