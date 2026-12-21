@@ -8,7 +8,7 @@ Programação Web, UEPB, 2026.2. Autora: Letícia Montenegro.
 - Aplicação publicada: (link da Vercel)
 - API (Render): https://p1-leticia-clinica-api.onrender.com
 - Repositório do Projeto 1: https://github.com/montenegroleticia/progweb-p1-leticia-montenegro
-- Protótipo no Figma: (link do Figma)
+- Protótipo no Figma: https://www.figma.com/proto/E6BiSNhh4f4JNzSbySfVis/Projeto-2---Let%C3%ADcia-Montenegro?node-id=4-2&starting-point-node-id=4%3A2
 
 > A API está no plano grátis do Render: ela dorme depois de 15 minutos sem acesso e leva cerca de um minuto para acordar. Enquanto isso a tela mostra "Carregando…" e, se demorar demais, o erro com o botão "Tentar de novo".
 
