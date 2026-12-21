@@ -24,7 +24,10 @@ Um sistema para clínicas que permite cadastrar pacientes e agendar, acompanhar 
 - Estado e onde ele mora: cada página (`PacientesPage`, `ConsultasPage`) guarda a lista, o estado da tela, o aviso e quem está sendo editado, porque é o pai comum do formulário e da lista. Cada campo tem o seu estado dentro do formulário
 
 ## Link do Figma
-(em casa: cole aqui o link de compartilhamento)
+- Protótipo (modo apresentação): https://www.figma.com/proto/E6BiSNhh4f4JNzSbySfVis/Projeto-2---Let%C3%ADcia-Montenegro?node-id=4-2&starting-point-node-id=4%3A2
+- Arquivo: https://www.figma.com/design/E6BiSNhh4f4JNzSbySfVis/Projeto-2---Let%C3%ADcia-Montenegro
+
+Tem dois fluxos: "Cadastrar e remover paciente" (as telas 1 a 5) e "Erro e tentar de novo" (erro, carregando e volta pra lista). Os quatro estados da lista estão na segunda linha de frames
 
 ## Teste com uma pessoa
 (em casa: quem testou e dois pontos em que ela travou)
